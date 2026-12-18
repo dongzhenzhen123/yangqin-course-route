@@ -1,0 +1,10 @@
+{
+  "courses": {
+    "A3": {"previous": [20, 0]},
+    "D4": {"A": [32, 0], "B": [64, 0]},
+    "G4": {"next": [48, 0]},
+    "C5": {"left-course": [24, 18]}
+  },
+  "start_cm": {"left": [21, 14]},
+  "phrase": [["right", "A3"], ["left", "C5"], ["right", "D4"], ["right", "G4"]]
+}
